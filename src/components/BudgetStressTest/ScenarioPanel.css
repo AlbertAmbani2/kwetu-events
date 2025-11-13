@@ -1,0 +1,22 @@
+/* ScenarioPanel.css */
+.scenario-panel {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.save-scenario {
+    background: #1d3557;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.hint {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #666;
+    font-style: italic;
+}

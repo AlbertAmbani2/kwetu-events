@@ -1,0 +1,55 @@
+/* src/components/BudgetStressTest/BudgetStressTest.css */
+.stress-test {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+/* Sticky Export Button */
+.export-btn {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: #2a9d8f;
+    color: white;
+    border: none;
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    box-shadow: 0 4px 16px rgba(42, 157, 143, 0.3);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+.export-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(42, 157, 143, 0.4);
+}
+
+.export-btn.pulse {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 4px 16px rgba(42, 157, 143, 0.3);
+    }
+
+    50% {
+        box-shadow: 0 4px 24px rgba(42, 157, 143, 0.5);
+    }
+
+    100% {
+        box-shadow: 0 4px 16px rgba(42, 157, 143, 0.3);
+    }
+}

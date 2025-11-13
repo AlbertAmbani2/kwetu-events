@@ -1,0 +1,39 @@
+/* src/components/StressTest/RiskGauge.css */
+.risk-gauge {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.gauge {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    background: #e9ecef;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.fill {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transition: height 0.4s ease;
+}
+
+.value {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1d3557;
+}
+
+.breakdown {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: #1d3557;
+}

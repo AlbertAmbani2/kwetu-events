@@ -1,0 +1,16 @@
+/* src/components/StressTest/ExportButton.css */
+.export-btn {
+    background: #2a9d8f;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.export-btn:hover {
+    opacity: 0.9;
+}
