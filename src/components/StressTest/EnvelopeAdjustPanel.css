@@ -1,0 +1,13 @@
+/* EnvelopeAdjustPanel.css */
+.envelope-panel {
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.envelope-item {
+    margin: 1rem 0;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}

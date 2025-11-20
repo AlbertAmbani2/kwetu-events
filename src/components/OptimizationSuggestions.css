@@ -1,0 +1,14 @@
+/* OptimizationSuggestions.css */
+.suggestions {
+    margin-top: 1rem;
+}
+
+.sug-item {
+    background: #2a9d8f;
+    color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 0.5rem 0;
+    display: flex;
+    justify-content: space-between;
+}

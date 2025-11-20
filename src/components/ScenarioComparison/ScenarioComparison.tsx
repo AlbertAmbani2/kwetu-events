@@ -56,6 +56,11 @@ export const ScenarioComparison = () => {
                     );
                 })}
             </div>
+            <div className="envelope-diff">
+                {scenario.envelopes.map(e => (
+                    <p key={e.category}>{e.category}: Alloc {e.allocated}, Spent {e.spent}</p>
+                ))}
+            </div>
         </div>
     );
 };

@@ -1,8 +1,8 @@
 // src/components/BudgetStressTest/BudgetStressTest.tsx
 import { RiskGauge } from '../StressTest/RiskGauge';
-import { StressSliders } from '../StressTest/StressSliders';
+import { EnvelopeAdjustPanel } from '../StressTest/EnvelopeAdjustPanel';
 import { ScenarioPanel } from './ScenarioPanel';
-import { ExportButton } from '../StressTest/ExportButton';
+// import { ExportButton } from '../StressTest/ExportButton';
 import './BudgetStressTest.css';
 import { ScenarioComparison } from '../ScenarioComparison/ScenarioComparison';
 
@@ -11,12 +11,12 @@ export const BudgetStressTest = () => {
         <div className="stress-test">
             <RiskGauge />
 
-            <StressSliders />
+            <EnvelopeAdjustPanel />
 
             <ScenarioPanel />
             <ScenarioComparison />
 
-            <ExportButton />
+            {/* <ExportButton /> */}
         </div>
     );
 };
